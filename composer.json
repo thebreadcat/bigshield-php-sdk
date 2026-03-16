@@ -1,0 +1,34 @@
+{
+    "name": "bigshield/bigshield",
+    "description": "Multi-signal email validation SDK. Detect fake signups, burner emails, and disposable domains.",
+    "type": "library",
+    "license": "MIT",
+    "require": {
+        "php": ">=8.0",
+        "ext-curl": "*",
+        "ext-json": "*"
+    },
+    "autoload": {
+        "psr-4": {
+            "BigShield\\": "src/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "BigShield\\Tests\\": "tests/"
+        }
+    },
+    "keywords": [
+        "email",
+        "validation",
+        "spam",
+        "fraud",
+        "burner",
+        "disposable"
+    ],
+    "homepage": "https://bigshield.app",
+    "support": {
+        "docs": "https://bigshield.app/docs",
+        "source": "https://github.com/bigshield/bigshield-php"
+    }
+}
